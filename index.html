@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <title>Tip Calculator</title>
+  </head>
+  <body>
+    <div class="constainer">
+      <header class="header">
+        <h1>Tip Calculator</h1>
+      </header>
+
+      <div class="calculator-container">
+        <div class="tip-header-container">
+          <h3 class="header">Calculate Tip</h3>
+        </div>
+        <div class="total-input-container">
+          <div class="info-wrapper">
+            <label for="total">what was the total?</label>
+            <input type="text" name="total" id="total" />
+          </div>
+          <div class="info-wrapper">
+            <label for="resturant-name">* resturant name?</label>
+            <input type="text" name="resturant-name" id="resturant-name" />
+          </div>
+        </div>
+        <div class="main-tip-content">
+          <div class="resturant-history-tip-bill-result">
+            <div class="tip-history">
+              <div class="history-header">
+                <h3 class="header">tip history</h3>
+              </div>
+              <div class="history-table">
+                <table class="tip-history">
+                  <tr class="resturant-name-tr">
+                    <th>Resturant</th>
+                  </tr>
+                  <tr class="resturant-bill-tr">
+                    <th>Bill</th>
+                  </tr>
+                  <tr class="resturant-tip-tr">
+                    <th>Tip</th>
+                  </tr>
+                  <tr class="resturant-sum-tr">
+                    <th>Total</th>
+                  </tr>
+                </table>
+              </div>
+            </div>
+          </div>
+          <div class="tip-precent">
+            <label for="prec">choose %...</label>
+            <select name="prec" id="prec">
+              <option value="">choose % ...</option>
+              <option value="10" class="opt-a">10</option>
+              <option value="15" class="opt-b">15</option>
+              <option value="20" class="opt-c">20</option>
+              <option value="own" class="opt-d">your own amount...</option>
+            </select>
+            <div class="info-wrapper-own-prec hidden">
+              <label for="own-prec">choose your own %:</label>
+              <input
+                type="text"
+                name="own-prec"
+                id="own-prec"
+                class="own-prec"
+              />
+            </div>
+          </div>
+        </div>
+        <div class="display-message">
+          <p class="message">here will be displayed a message</p>
+        </div>
+        <div class="tip-footer-btn">
+          <button class="btn">Calculate!</button>
+        </div>
+      </div>
+    </div>
+    <script src="assets/javascript/script.js"></script>
+  </body>
+</html>
